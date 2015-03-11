@@ -21,8 +21,8 @@ v2.2.6 での動作検証をしています。
 ## <a name="use">使用手順
 
 1. Ss5Converterを使ってアニメデータからsspbファイルを作製します。
-
- [Ss5Converterの使い方はこちらを参照してください](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
+  Ss5ConverterはSpriteStudio5SDKに含まれています。  
+ [こちらを参照してください](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
  ※コンバーターが更新されていると正しく再生されない可能性があります。最新のコンバーターを使用してください。
 
