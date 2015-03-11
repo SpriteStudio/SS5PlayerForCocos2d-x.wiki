@@ -64,7 +64,7 @@ v2.2.6 での動作検証をしています。
 
 - X回転、Y回転について  
   cocos2d-x Ver2.x対応のSS5PlayerはX回転、Y回転に対応していません。  
-　cocos2d-x Ver3.x対応のSS5PlayerでX回転、Y回転を行う場合は、アプリケーションの初期化で平行投影を設定しないと描画結果がSS5と異なります。  
+  cocos2d-x Ver3.x対応のSS5PlayerでX回転、Y回転を行う場合は、アプリケーションの初期化で平行投影を設定しないと描画結果がSS5と異なります。  
 　  
   ```
   auto director = Director::getInstance();
@@ -87,7 +87,8 @@ v2.2.6 での動作検証をしています。
 - [対応している機能の一覧表](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/
 )
 
-## <a name="ikou">[SSPlayer(旧バージョン) から移行する方へ](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki/PortingManualFromSSPlayerToSS5PlayerForCocos2dx)
+## <a name="ikou">SSPlayer(旧バージョン) から移行する方へ
+[こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki/PortingManualFromSSPlayerToSS5PlayerForCocos2dx)
 
 ## <a name="download">ダウンロード
 
