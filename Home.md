@@ -12,7 +12,7 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Cocos2d-x
 
 ## <a name="taiou">対応する Cocos2d-x のバージョン
 
-v3.3 での動作検証をしています。  
+v3.4 での動作検証をしています。  
 v2.2.6 での動作検証をしています。  
 
 **※上記以外のバージョン、および非正式版(アルファ、ベータ、rc 等)については動作保証していません。  
@@ -42,14 +42,14 @@ v2.2.6 での動作検証をしています。
   this->addChild(player);
   ```
 
-  その他の再生、制御方法については [SS5Player.h](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/blob/master/Players/Cocos2d-x/SS5Player.h) のPlayer クラスのコメントをご覧ください。
+  その他の再生、制御方法については [SS5Player.h](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/blob/master/Players/Cocos2d-x_v3/SS5Player.h) のPlayer クラスのコメントをご覧ください。
 
 ## <a name="reference">リファレンス
 - [こちらを参照してください。](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/index.html)
 
 ## <a name="sample">サンプルプログラム
-- SpriteStudio5-SDK\samples\cocos2d-xにcocos2d-x のサンプルプログラムが含まれています。
-- v3.3で動作を確認しています。
+- samples\cocos2d-xにcocos2d-x のサンプルプログラムが含まれています。
+- v3.4で動作を確認しています。
 
 ## <a name="multitex">マルチ解像度対応について
 - 解像度によって読み込むテクスチャを変更する  
