@@ -1,4 +1,5 @@
 ### はじめに
+- [概要](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki#abut)
 - [ライセンス](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/blob/master/LICENSE)
 - [対応バージョン](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki#different-SSPU)
 
