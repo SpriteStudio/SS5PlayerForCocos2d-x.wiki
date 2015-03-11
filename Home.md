@@ -6,11 +6,11 @@
 
 ==============================================================================
 
-## 概要
+## <a name="abut">概要
 
 OPTPiX SpriteStudio 5 で制作したアニメーションデータを Cocos2d-x 上で再生するためのプログラムです。
 
-## 対応する Cocos2d-x のバージョン
+## <a name="taiou">対応する Cocos2d-x のバージョン
 
 v3.3 での動作検証をしています。
 
@@ -19,7 +19,7 @@ v2.2.6 での動作検証をしています。
 **※上記以外のバージョン、および非正式版(アルファ、ベータ、rc 等)については動作保証していません。  
 また、今後も基本的に正式版のみへの対応となりますのでご注意下さい。**  
 
-## ダウンロード
+## <a name="download">ダウンロード
 
 Players フォルダの Cocos2d-x フォルダの中にソースファイルとヘッダファイルがあります。
 
@@ -29,7 +29,7 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 
 [develop 版](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/tree/develop/Players/)
 
-## 使用手順
+## <a name="use">使用手順
 
 1. Ss5Converterを使ってアニメデータからsspbファイルを作製します。
 
@@ -55,12 +55,12 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 
   その他の再生、制御方法については [SS5Player.h](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/blob/master/Players/Cocos2d-x/SS5Player.h) のPlayer クラスのコメントをご覧ください。
 
-## サンプルプログラム
+## <a name="sample">サンプルプログラム
 
 - SpriteStudio5-SDK\samples\cocos2d-xにcocos2d-x のサンプルプログラムが含まれています。
 - v3.3で動作を確認しています。
 
-## マルチ解像度対応について
+## <a name="multitex">マルチ解像度対応について
 
 - 解像度によって読み込むテクスチャを変更する
 
@@ -69,7 +69,7 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
   画像ファイル名はアニメで使用している名前と同じ名前で用意してください。  
 
 
-## 制限される機能
+## <a name="seigen">制限される機能
 
 - X回転、Y回転について  
   cocos2d-x Ver2.x対応のSS5PlayerはX回転、Y回転に対応していません。  
@@ -96,9 +96,9 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 - [対応している機能の一覧表](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/
 )
 
-## [リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/index.html)
+## <a name="reference">[リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/index.html)
 
-## [SSPlayer(旧バージョン) から移行する方へ](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki/PortingManualFromSSPlayerToSS5PlayerForCocos2dx)
+## <a name="ikou">[SSPlayer(旧バージョン) から移行する方へ](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki/PortingManualFromSSPlayerToSS5PlayerForCocos2dx)
 
 ## <a name="inquiry">お問い合わせ
 
