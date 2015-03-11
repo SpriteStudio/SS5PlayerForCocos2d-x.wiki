@@ -19,9 +19,9 @@ v2.2.6 での動作検証をしています。
 **※上記以外のバージョン、および非正式版(アルファ、ベータ、rc 等)については動作保証していません。  
 また、今後も基本的に正式版のみへの対応となりますのでご注意下さい。**  
 
-## [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CCocos2d-x&page=1&state=open)
+## [既知の不具合](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues?labels=bug%2CCocos2d-x&page=1&state=open)
 
-## [未対応の課題](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=Cocos2d-x&page=1&state=open)
+## [未対応の課題](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues?labels=Cocos2d-x&page=1&state=open)
 
 ## 取得場所
 
@@ -29,15 +29,15 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 
 任意のプロジェクトに追加して使用してください。
 
-[master 版](https://github.com/SpriteStudio/SpriteStudio5-SDK/tree/master/Players/)
+[master 版](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/tree/master/Players/)
 
-[develop 版](https://github.com/SpriteStudio/SpriteStudio5-SDK/tree/develop/Players/)
+[develop 版](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/tree/develop/Players/)
 
 ## 使用手順
 
 1. Ss5Converterを使ってアニメデータからsspbファイルを作製します。
 
- [Ss5Converterの使い方はこちらを参照してください](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
+ [Ss5Converterの使い方はこちらを参照してください](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
  ※コンバーターが更新されていると正しく再生されない可能性があります。最新のコンバーターを使用してください。
 
@@ -57,7 +57,7 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
   this->addChild(player);
   ```
 
-  その他の再生、制御方法については [SS5Player.h](https://github.com/SpriteStudio/SpriteStudio5-SDK/blob/master/Players/Cocos2d-x/SS5Player.h) のPlayer クラスのコメントをご覧ください。
+  その他の再生、制御方法については [SS5Player.h](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/blob/master/Players/Cocos2d-x/SS5Player.h) のPlayer クラスのコメントをご覧ください。
 
 ## サンプルプログラム
 
@@ -107,4 +107,4 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 
 ## [リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/index.html)
 
-## [SSPlayer(旧バージョン) から移行する方へ](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/PortingManualFromSSPlayerToSS5PlayerForCocos2dx)
+## [SSPlayer(旧バージョン) から移行する方へ](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki/PortingManualFromSSPlayerToSS5PlayerForCocos2dx)
