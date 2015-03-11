@@ -19,16 +19,6 @@ v2.2.6 での動作検証をしています。
 **※上記以外のバージョン、および非正式版(アルファ、ベータ、rc 等)については動作保証していません。  
 また、今後も基本的に正式版のみへの対応となりますのでご注意下さい。**  
 
-## <a name="download">ダウンロード
-
-Players フォルダの Cocos2d-x フォルダの中にソースファイルとヘッダファイルがあります。
-
-任意のプロジェクトに追加して使用してください。
-
-[master 版](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/tree/master/Players/)
-
-[develop 版](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/tree/develop/Players/)
-
 ## <a name="use">使用手順
 
 1. Ss5Converterを使ってアニメデータからsspbファイルを作製します。
@@ -99,6 +89,13 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 ## <a name="reference">[リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/index.html)
 
 ## <a name="ikou">[SSPlayer(旧バージョン) から移行する方へ](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki/PortingManualFromSSPlayerToSS5PlayerForCocos2dx)
+
+## <a name="download">ダウンロード
+
+Players フォルダの Cocos2d-x フォルダの中にソースファイルとヘッダファイルがあります。  
+任意のプロジェクトに追加して使用してください。  
+[master 版](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/tree/master/Players/)  
+[develop 版](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/tree/develop/Players/)  
 
 ## <a name="inquiry">お問い合わせ
 
