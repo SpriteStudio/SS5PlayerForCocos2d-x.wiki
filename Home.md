@@ -19,11 +19,7 @@ v2.2.6 での動作検証をしています。
 **※上記以外のバージョン、および非正式版(アルファ、ベータ、rc 等)については動作保証していません。  
 また、今後も基本的に正式版のみへの対応となりますのでご注意下さい。**  
 
-## [既知の不具合](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues?labels=bug%2CCocos2d-x&page=1&state=open)
-
-## [未対応の課題](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues?labels=Cocos2d-x&page=1&state=open)
-
-## 取得場所
+## ダウンロード
 
 Players フォルダの Cocos2d-x フォルダの中にソースファイルとヘッダファイルがあります。
 
@@ -75,32 +71,27 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 
 ## 制限される機能
 
-- X回転、Y回転について
-
-  cocos2d-x Ver2.x対応のSS5PlayerはX回転、Y回転に対応していません。
-  
-  cocos2d-x Ver3.x対応のSS5PlayerでX回転、Y回転を行う場合は、アプリケーションの初期化で平行投影を設定しないと描画結果がSS5と異なります。
-
+- X回転、Y回転について  
+  cocos2d-x Ver2.x対応のSS5PlayerはX回転、Y回転に対応していません。  
+　cocos2d-x Ver3.x対応のSS5PlayerでX回転、Y回転を行う場合は、アプリケーションの初期化で平行投影を設定しないと描画結果がSS5と異なります。  
+　  
   ```
   auto director = Director::getInstance();
   //平行投影の設定
   director->setProjection(kCCDirectorProjection2D);
   ```
+　  
+  Z回転とX回転またはY回転を組み合わせると描画結果がSS5と異なります。  
 
-  Z回転とX回転またはY回転を組み合わせると描画結果がSS5と異なります。
+- 乗算ブレンドについて  
+  ブレンド方法に乗算を設定したパーツの描画結果がSS5と異なります。  
 
-- 乗算ブレンドについて
+- カラーブレンドについて  
+  カラーブレンドでアルファ値を変更しても反映されません。  
 
-  ブレンド方法に乗算を設定したパーツの描画結果がSS5と異なります。
-
-- カラーブレンドについて
-
-  カラーブレンドでアルファ値を変更しても反映されません。
-
-- Ver.4互換について
-  
-  アニメーションのプロジェクトの設定＞互換性にあるVer.4の項目にチェックが付いている場合、SS5と描画結果が異なります。  
-  すべてチェックを外した状態でアニメーションを作成してください。
+- Ver.4互換について  
+  アニメーションのプロジェクトの設定＞互換性にあるVer.4の項目にチェックが付いている場合、SS5と描画結果が異なります。    
+  すべてチェックを外した状態でアニメーションを作成してください。  
 
 - [対応している機能の一覧表](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/
 )
@@ -108,3 +99,69 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 ## [リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/index.html)
 
 ## [SSPlayer(旧バージョン) から移行する方へ](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki/PortingManualFromSSPlayerToSS5PlayerForCocos2dx)
+
+## <a name="inquiry">お問い合わせ
+
+### <a href="https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/labels/question" target="_blank">FAQ</a>
+
+### <a name="report_issue_bug">不具合を報告する
+1. <a href="https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/labels/bug" target="_blank">こちら</a>で既に同じ内容の不具合が無いかご確認ください。  
+
+1. 同じ内容の報告があった場合
+ - 何か追加情報がある場合はコメントに書いて下さい。
+
+1. 同じ内容の報告がない場合
+ - [New Issue]ボタンを押して新規作成します。
+ - ページ右の [Add Labels] で[bug]を選択します。
+ - 概要を Title に記入し、
+ - 詳細を Leave a comment に記入します。
+  - 同じ欄に、ご利用のSS5Player のバージョンを記載
+  - 同じ欄に、ご利用のcocos2d-x のバージョンを記載
+ - [Submit new issue] を押して完了です。
+
+1. 再現データの添付が必要な場合
+ - メール添付にて送付してください。
+ - 宛て先はウェブテクノロジの専用アドレス `github-spritestudio@webtech.co.jp` になります。
+ - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[SS5PlayerForCocos2dx]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>
+ - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
+ - **※重要なデータを含んでいる場合は、.zip を暗号化し、パスワードは別途お知らせください。**
+
+### <a name="report_issue_question">質問を投稿する
+1. <a href="https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/labels/question" target="_blank">こちら</a>で既に同じ内容の質問が無いかご確認ください。  
+
+1. 同じ内容の質問があった場合
+ - 何か追加情報がある場合はコメントに書いて下さい。
+
+1. 同じ内容の質問がない場合
+ - [New Issue]ボタンを押して新規作成します。
+ - ページ右の [Add Labels] で[question]を選択します。
+ - 概要を Title に記入し、
+ - 詳細を Leave a comment に記入して、
+ - [Submit new issue] を押して完了です。
+
+### <a name="report_issue_request">要望を投稿する
+1. <a href="https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/labels/request" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
+
+1. 同じ内容の要望があった場合
+ - 何か追加情報がある場合はコメントに書いて下さい。
+
+1. 同じ内容の要望がない場合
+ - [New Issue]ボタンを押して新規作成します。
+ - ページ右の [Add Labels] で[request]を選択します。
+ - 概要を Title に記入し、
+ - 詳細を Leave a comment に記入して、
+ - [Submit new issue] を押して完了です。
+
+### 旧バージョンのドキュメントについて
+[SpriteStudioArchiveをご参照ください。](https://github.com/SpriteStudioArchive)  
+
+==============================================================================
+
+株式会社ウェブテクノロジ  
+http://www.webtech.co.jp/  
+Copyright(C) Web Technology Corp.  
+
+==============================================================================
+
+* SpriteStudio, Web Technologyは、株式会社ウェブテクノロジの登録商標です。
+* その他の商品名は各社の登録商標または商標です。
