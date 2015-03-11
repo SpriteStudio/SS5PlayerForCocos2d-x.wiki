@@ -44,6 +44,8 @@ v2.2.6 での動作検証をしています。
 
   その他の再生、制御方法については [SS5Player.h](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/blob/master/Players/Cocos2d-x/SS5Player.h) のPlayer クラスのコメントをご覧ください。
 
+## <a name="reference">[リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/index.html)
+
 ## <a name="sample">サンプルプログラム
 
 - SpriteStudio5-SDK\samples\cocos2d-xにcocos2d-x のサンプルプログラムが含まれています。
@@ -84,8 +86,6 @@ v2.2.6 での動作検証をしています。
 
 - [対応している機能の一覧表](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/
 )
-
-## <a name="reference">[リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/index.html)
 
 ## <a name="ikou">[SSPlayer(旧バージョン) から移行する方へ](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki/PortingManualFromSSPlayerToSS5PlayerForCocos2dx)
 
