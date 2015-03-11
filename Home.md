@@ -44,21 +44,21 @@ v2.2.6 での動作検証をしています。
 
   その他の再生、制御方法については [SS5Player.h](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/blob/master/Players/Cocos2d-x/SS5Player.h) のPlayer クラスのコメントをご覧ください。
 
-## <a name="reference">[リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/index.html)
+## <a name="reference">リファレンス
+- [こちらを参照してください。](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/index.html)
 
 ## <a name="sample">サンプルプログラム
-
 - SpriteStudio5-SDK\samples\cocos2d-xにcocos2d-x のサンプルプログラムが含まれています。
 - v3.3で動作を確認しています。
 
 ## <a name="multitex">マルチ解像度対応について
-
-- 解像度によって読み込むテクスチャを変更する
-
+- 解像度によって読み込むテクスチャを変更する  
   director->setContentScaleFactor()を使用してリソースのスケールを変更した場合UVが変わり壊れたように見えます。  
   resman->addData()の第二引数にパスを指定する事によって、そのフォルダから画像を読み込む事ができます。  
   画像ファイル名はアニメで使用している名前と同じ名前で用意してください。  
 
+- UVをスケールに合わせて補正する  
+  Playerクラスのメンバ関数setContentScaleEneble()にtrueを設定すると、cocosに設定されたスケールからUVを補正して表示します。  
 
 ## <a name="seigen">制限される機能
 
