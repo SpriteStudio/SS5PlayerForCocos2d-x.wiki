@@ -4,7 +4,7 @@
 - [対応バージョン](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki#taiou)
 
 ### アップデート
-- [更新履歴](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/blob/develop/CHANGELOG.md)
+- [更新履歴](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/commits/develop)
 - [既知の不具合](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues?labels=bug&page=1&state=open)
 - [未対応の課題](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues?q=is%3Aopen+-label%3Aquestion+-label%3Abug)
 
