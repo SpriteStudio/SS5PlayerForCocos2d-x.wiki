@@ -37,7 +37,7 @@ v2.2.6 での動作検証をしています。
 
   auto player = ss::Player::create();
   player->setData("sample");		// ssbpファイル名（拡張子不要）
-  player->play("anime1");		// アニメーション名を指定(ssae名/アニメーション名も可能、詳しくは後述)
+  player->play("anime1");		// アニメーション名を指定(ssae名/アニメーションの形で指定してください)
   player->setPosition(200, 200);
   this->addChild(player);
   ```
