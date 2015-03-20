@@ -44,7 +44,7 @@ v2.2.6 での動作検証をしています。
 
 
 ## <a name="reference">リファレンス
-[SS5Player.h](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/blob/master/Players/Cocos2d-x_v3/SS5Player.h) のPlayer クラスのコメントをご覧ください。
+再生、制御方法については[SS5Player.h](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/blob/master/Players/Cocos2d-x_v3/SS5Player.h) のPlayer クラスのコメントをご覧ください。
 
 ## <a name="sample">サンプルプログラム
 - samples\cocos2d-xにcocos2d-x のサンプルプログラムが含まれています。
