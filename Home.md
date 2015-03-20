@@ -42,10 +42,9 @@ v2.2.6 での動作検証をしています。
   this->addChild(player);
   ```
 
-  その他の再生、制御方法については [SS5Player.h](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/blob/master/Players/Cocos2d-x_v3/SS5Player.h) のPlayer クラスのコメントをご覧ください。
 
 ## <a name="reference">リファレンス
-- [こちらを参照してください。](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/index.html)
+[SS5Player.h](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/blob/master/Players/Cocos2d-x_v3/SS5Player.h) のPlayer クラスのコメントをご覧ください。
 
 ## <a name="sample">サンプルプログラム
 - samples\cocos2d-xにcocos2d-x のサンプルプログラムが含まれています。
