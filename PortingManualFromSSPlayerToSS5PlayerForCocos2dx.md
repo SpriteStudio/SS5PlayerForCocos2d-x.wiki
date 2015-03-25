@@ -49,7 +49,7 @@ ss::Player* player;
 
 ```cpp
     // SSDataをResourceManagerに登録
-    ss::ResourceManager resourceManager = ss::ResourceManager::getInstance();
+    ss::ResourceManager* resourceManager = ss::ResourceManager::getInstance();
     resourceManager->addData("sample.ssbp");
     
     // SSPlayerを生成
