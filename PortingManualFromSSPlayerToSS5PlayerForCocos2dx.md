@@ -34,7 +34,7 @@ ss::Player* player;
 ```cpp
     // SSImageListの読み込み
     const char* fileName[] = {"sample.png",0};
-    mEffectImage = SSImageList::create(fileName);
+    SSImageList* ssImageList = SSImageList::create(fileName);
     
     // SSDataの読み込み(アニメーションごとに読み込む)
     unsigned char* data = SSPlayerHelper::loadFile("sample.ssba");
