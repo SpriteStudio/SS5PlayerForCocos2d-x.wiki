@@ -24,7 +24,7 @@ v2.2.6 での動作検証をしています。
 SSDK v1.4.5では新機能エフェクト機能を使用したアニメーションを使用した場合に、Ss5Converterからssbpファイルを作成するとワーニングの表示を行い、NULLパーツへ変換し出力する事でssbpの互換性を維持します。  
 事故を防ぐためにもOPTPiX SpriteStudio 5 SDK v1.4.5に付属されているSs5Converterへ更新していただきますようにお願いいたします。
   
-SpriteStudio5.5に対応したSSDKをv1.5.0、SS5Player For Cocos2d-xをv1.1.0として、sspbファイルの互換性のない形で作成する予定です。
+SpriteStudio5.5に対応したSSDKをv1.5.0、SS5Player For Cocos2d-xをv1.1.0として、sspbファイルの互換性のない形で作成する予定です。  
 プロジェクトの都合などでssbpファイルのフォーマットを変更できない場合はSSDK v1.4.5とSS5Player For Cocos2d-x　v1.0.4を継続して使用する事を検討してください。  
 
 ## <a name="use">使用手順
