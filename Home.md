@@ -109,6 +109,9 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 ## <a name="inquiry">お問い合わせ
 
 ### <a href="https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/labels/question" target="_blank">FAQ</a>
+- (重要)投稿した内容について  
+投稿した内容は全て一版に公開されますので個人情報や機密情報を記載しないようにご注意ください。  
+各プレイヤー、各ツールにはそれぞれのUssueへ投稿してください。
 
 ### <a name="report_issue_bug">不具合を報告する
 1. <a href="https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/labels/bug" target="_blank">こちら</a>で既に同じ内容の不具合が無いかご確認ください。  
