@@ -113,6 +113,9 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 投稿した内容は全て一版に公開されますので個人情報や機密情報を記載しないようにご注意ください。  
 各プレイヤー、各ツールにはそれぞれのIssueへ投稿してください。
 
+- 質問をIssueへの書き込むにはGitHubのアカウントが必要です。  
+アカウントをお持ちでない場合、[こちら](https://git-scm.com/book/ja/v2/GitHub-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%BA%96%E5%82%99%E3%81%A8%E8%A8%AD%E5%AE%9A)を参考にアカウントを作成してください。
+
 ### <a name="report_issue_bug">不具合を報告する
 1. <a href="https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/labels/bug" target="_blank">こちら</a>で既に同じ内容の不具合が無いかご確認ください。  
 
