@@ -15,7 +15,7 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Cocos2d-x
 v3系プレイヤー：v3.6 での動作検証をしています。  
 v2系プレイヤー：v2.2.6 での動作検証をしています。  
 
-- 対応するSpriteStudio 5 SDKのバージョン
+- 対応するSpriteStudio 5 SDKのバージョン  
 OPTPiX SpriteStudio 5 SDK v1.4.5に含まれるSs5Converterで動作確認をしています。
 
 **※上記以外のバージョン、および非正式版(アルファ、ベータ、rc 等)については動作保証していません。  
