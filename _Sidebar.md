@@ -2,7 +2,7 @@
 - [概要](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki#abut)
 - [ライセンス](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/blob/master/LICENSE)
 - [対応バージョン](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki#taiou)
-- [過去の対応バージョン](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7)
+- [対応バージョン一覧](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7)
 
 ### アップデート
 - [更新履歴master](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/commits/master)
