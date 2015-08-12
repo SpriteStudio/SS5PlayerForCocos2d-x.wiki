@@ -84,7 +84,7 @@ SpriteStudio5.5の新機能に対応したSSDKをv1.5.0、SS5Player For Cocos2d-
   director->setProjection(kCCDirectorProjection2D);
   ```
 　  
-  X回転とY回転を組み合わせた場合、パーツの原点を中央から変更していると描画結果がSS5と異なります。  
+  X回転、Y回転、Z回転の２つを組み合わせて回転する場合、パーツの原点を中央から変更していると描画結果がSS5と異なります。  
 
 - 乗算ブレンドについて  
   ブレンド方法に乗算を設定したパーツの描画結果がSS5と異なります。  
