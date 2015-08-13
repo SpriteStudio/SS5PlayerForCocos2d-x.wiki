@@ -76,7 +76,7 @@ SpriteStudio5.5の新機能に対応したSSDKをv1.5.0、SS5Player For Cocos2d-
 
 - X回転、Y回転について  
   cocos2d-x Ver2.x対応のSS5PlayerはX回転、Y回転に対応していません。  
-  cocos2d-x Ver3.x対応のSS5PlayerでX回転、Y回転を行う場合は、アプリケーションの初期化で平行投影を設定しないと描画結果がSS5と異なります。  
+  cocos2d-x Ver3.7対応のSS5PlayerでX回転、Y回転を行う場合は、アプリケーションの初期化で平行投影を設定しないと描画結果がSS5と異なります。  
 　  
   ```
   auto director = Director::getInstance();
