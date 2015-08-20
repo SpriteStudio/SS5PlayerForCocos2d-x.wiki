@@ -1,6 +1,6 @@
 ==============================================================================
 
-# SS5Player For Cocos2d-x　v1.0.6
+# SS5Player For Cocos2d-x　v1.0.7
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -18,7 +18,7 @@ v3系プレイヤー：v3.7 での動作検証をしています。
 v2系プレイヤー：v2.2.6 での動作検証をしています。  
 
 - 対応するSpriteStudio 5 SDKのバージョン  
-OPTPiX SpriteStudio 5 SDK v1.4.5に含まれるSs5Converterで動作確認をしています。
+OPTPiX SpriteStudio 5 SDK v1.4.6に含まれるSs5Converterで動作確認をしています。
 
 **※上記以外のバージョン、および非正式版(アルファ、ベータ、rc 等)については動作保証していません。  
 また、今後も基本的に正式版のみへの対応となりますのでご注意下さい。**  
