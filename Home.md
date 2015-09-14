@@ -1,6 +1,6 @@
 ==============================================================================
 
-# SS5Player For Cocos2d-x　v1.0.7
+# SS5Player For Cocos2d-x　v1.0.8
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
