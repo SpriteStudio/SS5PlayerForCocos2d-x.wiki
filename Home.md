@@ -1,6 +1,6 @@
 ==============================================================================
 
-# SS5Player For Cocos2d-x　v1.0.8
+# SS5Player For Cocos2d-x　v1.1.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -14,18 +14,17 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Cocos2d-x
 過去バージョンについては[対応バージョン一覧](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7
 )を参照してください。  
 - 対応するCocos2d-xのバージョン  
-v3系プレイヤー：v3.7 での動作検証をしています。  
+v3系プレイヤー：v3.8 での動作検証をしています。  
 v2系プレイヤー：v2.2.6 での動作検証をしています。  
-
-- 対応するSpriteStudio 5 SDKのバージョン  
-OPTPiX SpriteStudio 5 SDK v1.4.6に含まれるSs5Converterで動作確認をしています。
-
 **※上記以外のバージョン、および非正式版(アルファ、ベータ、rc 等)については動作保証していません。  
 また、今後も基本的に正式版のみへの対応となりますのでご注意下さい。**  
 
+- 対応するSpriteStudio 5 SDKのバージョン  
+OPTPiX SpriteStudio 5 SDK v1.5.0に含まれるSs5Converterで動作確認をしています。
+
 ## （重要）SpriteStudio5.5の対応について
-SpriteStudio5.5では機能追加に伴いアニメーションファイルのフォーマットが変更（新機能分の情報が追加）となります。  
-  
+SpriteStudio5.5では機能追加に伴いアニメーションファイルのフォーマットが変更（新機能分の情報が追加）となりました。  
+
 SSDK v1.4.5では新機能エフェクト機能を使用したアニメーションを使用した場合に、Ss5Converterからssbpファイルを作成するとワーニングの表示を行い、NULLパーツへ変換し出力する事でssbpの互換性を維持します。  
 事故を防ぐためにもOPTPiX SpriteStudio 5 SDK v1.4.5に付属されているSs5Converterへ更新していただきますようにお願いいたします。
   
