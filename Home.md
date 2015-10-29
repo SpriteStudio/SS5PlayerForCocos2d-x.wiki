@@ -108,58 +108,31 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 
 ## <a name="inquiry">お問い合わせ
 
-### <a href="https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/labels/question" target="_blank">投稿する前にこちらのFAQをご確認ください。</a>
-- (重要)投稿した内容について  
-投稿した内容は全て一版に公開されますので個人情報や機密情報を記載しないようにご注意ください。  
-各プレイヤー、各ツールにはそれぞれのIssueへ投稿してください。
+### <a href="https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues" target="_blank">まずこちらのリンクからIssuesページを開き過去に投稿されたFAQをご確認ください。</a>
+<a href="https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/labels/question" target="_blank">Issuesページの質問だけ表示する場合はこちら</a>  
+<a href="https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/labels/bug" target="_blank">Issuesページの不具合だけ表示する場合はこちら</a>  
+<a href="https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/labels/request" target="_blank">Issuesページの要望だけ表示する場合はこちら</a>  
+同じ内容の質問があった場合、何か追加情報がある場合はコメントに書いて下さい。  
 
-- 質問をIssueへの書き込むにはGitHubのアカウントが必要です。  
-アカウントをお持ちでない場合、[こちら](https://git-scm.com/book/ja/v2/GitHub-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%BA%96%E5%82%99%E3%81%A8%E8%A8%AD%E5%AE%9A)を参考にアカウントを作成してください。
+### 質問、不具合、要望を投稿する方法
+- **投稿前に必ずお読みください**  
+  - (重要)投稿した内容について  
+投稿した内容は全て一般に公開されますので個人情報や機密情報を記載しないようにご注意ください。  
+  - 質問をIssueへの書き込むにはGitHubのアカウントが必要です。  
+アカウントをお持ちでない場合、[こちらのGitHubチュートリアル](https://git-scm.com/book/ja/v2/GitHub-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%BA%96%E5%82%99%E3%81%A8%E8%A8%AD%E5%AE%9A)を参考にアカウントを作成してください。
+  - 別のプレイヤー、別のツールの質問は<a href="http://www.webtech.co.jp/help/ja/spritestudio/inquiries/" target="_blank">それぞれのページ</a>へ投稿してください。
 
-### <a name="report_issue_bug">不具合を報告する
-1. <a href="https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/labels/bug" target="_blank">こちら</a>で既に同じ内容の不具合が無いかご確認ください。  
+- 投稿する  
+Title欄に先頭にバージョン番号をvX.X.Xとつけて概要を記入し、Leave a comment に詳細を記入します。  
+[Submit new issue] ボタンを押して完了です。後ほど担当者が確認しコメントいたします。  
+  - <a href="https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues/" target="_blank">こちらのリンクからIssuesページを開き</a>緑の[New Issue]ボタンを押すと投稿フォームが開きます。  
+![New Issueボタン](https://raw.githubusercontent.com/wiki/SpriteStudio/SpriteStudio5-SDK/image/newissue.png)
 
-1. 同じ内容の報告があった場合
- - 何か追加情報がある場合はコメントに書いて下さい。
-
-1. 同じ内容の報告がない場合
- - [New Issue]ボタンを押して新規作成します。
- - 先頭にプレイヤーのバージョン番号をvX.X.Xとつけて概要を Title に記入し、
- - 詳細を Leave a comment に記入します。
-  - 同じ欄に、ご利用のSS5Player のバージョンを記載
-  - 同じ欄に、ご利用のcocos2d-x のバージョンを記載
- - [Submit new issue] を押して完了です。
-
-1. 再現データの添付が必要な場合
- - メール添付にて送付してください。
- - 宛て先はウェブテクノロジの専用アドレス `github-spritestudio@webtech.co.jp` になります。
- - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[SS5PlayerForCocos2dx]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>
+- 再現データの添付が必要な場合  
+  - ウェブテクノロジの専用メールアドレス `github-spritestudio@webtech.co.jp` に添付して送付してください。  
+ - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[SS5PlayerForCocos2d-x]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>  
  - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
  - **※重要なデータを含んでいる場合は、.zip を暗号化し、パスワードは別途お知らせください。**
-
-### <a name="report_issue_question">質問を投稿する
-1. <a href="https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/labels/question" target="_blank">こちら</a>で既に同じ内容の質問が無いかご確認ください。  
-
-1. 同じ内容の質問があった場合
- - 何か追加情報がある場合はコメントに書いて下さい。
-
-1. 同じ内容の質問がない場合
- - [New Issue]ボタンを押して新規作成します。
- - 先頭にプレイヤーのバージョン番号をvX.X.Xとつけて概要を Title に記入し、
- - 詳細を Leave a comment に記入して、
- - [Submit new issue] を押して完了です。
-
-### <a name="report_issue_request">要望を投稿する
-1. <a href="https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/labels/request" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
-
-1. 同じ内容の要望があった場合
- - 何か追加情報がある場合はコメントに書いて下さい。
-
-1. 同じ内容の要望がない場合
- - [New Issue]ボタンを押して新規作成します。
- - 先頭にプレイヤーのバージョン番号をvX.X.Xとつけて概要を Title に記入し、
- - 詳細を Leave a comment に記入して、
- - [Submit new issue] を押して完了です。
 
 ### 旧バージョンのドキュメントについて
 [SpriteStudioArchiveをご参照ください。](https://github.com/SpriteStudioArchive)  
