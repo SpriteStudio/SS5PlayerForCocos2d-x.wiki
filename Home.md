@@ -38,6 +38,7 @@ SpriteStudio5.5では機能追加に伴いアニメーションファイルの�
 1. プログラム側へ組み込みます。
 
   例として sample.sspj を変換して作られた sample.ssbp に含まれるアニメーションを再生する場合は以下の様になります。
+  [v1.1.3以前をお使いの方はこちらの記事も参照してください。](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues/32)
   ```
   #include "SS5Player.h"
 
