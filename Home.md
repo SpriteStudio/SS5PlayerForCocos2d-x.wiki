@@ -40,13 +40,20 @@ SpriteStudio5.5では機能追加に伴いアニメーションファイルの�
   例として sample.sspj を変換して作られた sample.ssbp に含まれるアニメーションを再生する場合は以下の様になります。
   ```
   #include "SS5Player.h"
- 
+
+  //---- 
+  //プレイヤーが共有するエフェクトバッファを作成します。
+  //バッファは常駐されますのでゲーム起動時等に1度行ってください。
+  auto ss5man = ss::SS5Manager::getInstance();
+  ss5man->createEffectBuffer(1024);			//エフェクト用バッファの作成
+  //---- 
+
   auto resman = ss::ResourceManager::getInstance();
   resman->addData("sample.ssbp");
 
   auto player = ss::Player::create();
   player->setData("sample");		// ssbpファイル名（拡張子不要）
-  player->play("anime1");		// アニメーション名を指定(ssae名/アニメーションの形で指定してください)
+  player->play("sample/anime1");	// アニメーション名を指定(ssae名/アニメーションの形で指定してください)
   player->setPosition(200, 200);
   this->addChild(player);
   ```
