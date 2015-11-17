@@ -55,7 +55,7 @@ ss::Player* player;
     // SSPlayerを生成
     ss::Player* ssPlayer = ss::Player::create();
 
-    // ImageList(png名)の読み込み
+    // ssbpの読み込み
     ssPlayer->setData("sample");
 
     // "ssae名/アニメーション名"で呼び出し可
