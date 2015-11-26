@@ -20,8 +20,8 @@ v2系プレイヤー：v2.2.6 での動作検証をしています。
 また、今後も基本的に正式版のみへの対応となりますのでご注意下さい。**  
 
 - 対応するSpriteStudio 5 SDKのバージョン  
-対応するssbpファイルのフォーマットバージョンは2です。  
-OPTPiX SpriteStudio 5 SDK v1.5.2に含まれるSs5Converterで動作確認をしています。
+対応するssbpファイルのフォーマットバージョンは3です。  
+OPTPiX SpriteStudio 5 SDK v1.6.0に含まれるSs5Converterで動作確認をしています。
 
 ## （重要）SS5PlayerとSpriteStudioSDKの互換性について  
 SpriteStudioSDKに付属されているSs5converterで出力するssbpファイルにはフォーマットバージョンが存在します。  
