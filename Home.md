@@ -22,10 +22,12 @@ v2系プレイヤー：v2.2.6 での動作検証をしています。
 - 対応するSpriteStudio 5 SDKのバージョン  
 OPTPiX SpriteStudio 5 SDK v1.5.2に含まれるSs5Converterで動作確認をしています。
 
-## （重要）SpriteStudio5.5の対応について
-SpriteStudio5.5では機能追加に伴いアニメーションファイルのフォーマットが変更（新機能分の情報が追加）となりました。  
-それに伴いSS5Player For Cocos2d-x　v1.1.Xとv1.0.Xではssbpファイルの互換性がありません。  
-プロジェクトの都合などでssbpファイルのフォーマットを変更できない場合はSSDK v1.4.5とSS5Player For Cocos2d-x　v1.0.Xを継続して使用する事を検討してください。  
+## （重要）SS5PlayerとSpriteStudioSDKの互換性について  
+SpriteStudioSDKに付属されているSs5converterで出力するssbpファイルにはフォーマットバージョンが存在します。  
+[フォーマットバージョンの一覧はこちら](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
+SS5Player For Cocos2d-x　の対応しているフォーマットバージョンを確認し、対応したSs5converterを使用してください。  
+フォーマットバージョンが異なる場合ssbpファイル読み込み時にエラーとなります。  
+プロジェクトの都合などでssbpファイルのフォーマットを変更できない場合は動作している組み合わせを継続して使用する事を検討してください。  
 
 ## <a name="use">使用手順
 
