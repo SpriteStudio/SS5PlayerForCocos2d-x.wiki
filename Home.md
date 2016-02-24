@@ -115,8 +115,8 @@ SS5Playerの対応しているフォーマットバージョンを確認し、�
 
 Players フォルダの Cocos2d-x フォルダの中にソースファイルとヘッダファイルがあります。  
 任意のプロジェクトに追加して使用してください。  
-[master 版](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/tree/master/Players/)  
-[develop 版](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/tree/develop/Players/)  
+[master 版](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/archive/master.zip)  
+[develop 版](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/archive/develop.zip)  
 
 ## <a name="inquiry">お問い合わせ
 
