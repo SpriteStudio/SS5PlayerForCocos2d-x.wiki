@@ -1,6 +1,6 @@
 ==============================================================================
 
-# SS5Player For Cocos2d-x　v1.2.2
+# SS5Player For Cocos2d-x　v1.2.3
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -104,6 +104,10 @@ SS5Playerの対応しているフォーマットバージョンを確認し、�
 - Ver.4互換について  
   アニメーションのプロジェクトの設定＞互換性にあるVer.4の項目にチェックが付いている場合、SS5と描画結果が異なります。    
   すべてチェックを外した状態でアニメーションを作成してください。  
+
+- モーションブレンドについて  
+  モーションブレンド再生を行うためには遷移前、遷移先のアニメーションの条件を満たす必要があります。  
+  必要な条件は[こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues/43)  
 
 - [対応している機能の一覧表](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/
 )
