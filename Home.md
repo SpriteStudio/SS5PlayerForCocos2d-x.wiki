@@ -109,6 +109,9 @@ SS5Playerの対応しているフォーマットバージョンを確認し、�
   モーションブレンド再生を行うためには遷移前、遷移先のアニメーションの条件を満たす必要があります。  
   必要な条件は[こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues/43)  
 
+- X、Y座標の最大値
+  X、Y座標の最大値は-3276～3276までとなっています。
+
 - [対応している機能の一覧表](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/
 )
 
