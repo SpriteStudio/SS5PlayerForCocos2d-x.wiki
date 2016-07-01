@@ -1,6 +1,6 @@
 ==============================================================================
 
-# SS5Player For Cocos2d-x　v1.2.6
+# SS5Player For Cocos2d-x　v1.3.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -9,19 +9,23 @@
 ## <a name="abut">概要
 
 OPTPiX SpriteStudio 5 で制作したアニメーションデータを Cocos2d-x 上で再生するためのプログラムです。
-
+[更新内容はこちらのIssueを参照してください。](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues)  
+  
 ## <a name="taiou">対応バージョン
 過去バージョンについては[対応バージョン一覧](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7
 )を参照してください。  
 - 対応するCocos2d-xのバージョン  
-v3系プレイヤー：v3.10 での動作検証をしています。  
+v3系プレイヤー：v3.11 での動作検証をしています。  
 v2系プレイヤー：v2.2.6 での動作検証をしています。  
 **※上記以外のバージョン、および非正式版(アルファ、ベータ、rc 等)については動作保証していません。  
 また、今後も基本的に正式版のみへの対応となりますのでご注意下さい。**  
 
 - 対応するSpriteStudio 5 SDKのバージョン  
-対応するssbpファイルのフォーマットバージョンは3です。  
-OPTPiX SpriteStudio 5 SDK v1.6.2に含まれるSs5Converterで動作確認をしています。  
+対応するssbpファイルのフォーマットバージョンは4です。  
+OPTPiX SpriteStudio 5 SDK v1.7.0に含まれるSs5Converterで動作確認をしています。  
+
+- 対応するSpriteStudio 5 のバージョン  
+OPTPiX SpriteStudio 5.7.0のエフェクトの挙動と同等になります。    
 
 ## （重要）SS5PlayerとSpriteStudioSDKの互換性について  
 SpriteStudioSDKに付属されているSs5converterで出力するssbpファイルにはフォーマットバージョンが存在します。  
