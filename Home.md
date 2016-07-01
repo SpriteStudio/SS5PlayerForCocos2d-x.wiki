@@ -8,7 +8,7 @@
 
 ## <a name="abut">概要
 
-OPTPiX SpriteStudio 5 で制作したアニメーションデータを Cocos2d-x 上で再生するためのプログラムです。
+OPTPiX SpriteStudio 5 で制作したアニメーションデータを Cocos2d-x 上で再生するためのプログラムです。  
 [更新内容はこちらのIssueを参照してください。](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues)  
   
 ## <a name="taiou">対応バージョン
