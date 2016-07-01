@@ -26,7 +26,8 @@ OPTPiX SpriteStudio 5 SDK v1.7.0に含まれるSs5Converterで動作確認をし
 
 - 対応するSpriteStudio 5 のバージョン  
 OPTPiX SpriteStudio 5.7.0のエフェクトの挙動と同等になります。    
-
+プレイヤーをアップデートする場合はOPTPiX SpriteStudio 5.7.0でエフェクトファイルの調整、確認を行ってください。  
+  
 ## （重要）SS5PlayerとSpriteStudioSDKの互換性について  
 SpriteStudioSDKに付属されているSs5converterで出力するssbpファイルにはフォーマットバージョンが存在します。  
 [フォーマットバージョンの一覧はこちら](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
