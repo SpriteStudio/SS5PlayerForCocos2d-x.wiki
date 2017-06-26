@@ -15,7 +15,7 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Cocos2d-x
 過去バージョンについては[対応バージョン一覧](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7
 )を参照してください。  
 - 対応するCocos2d-xのバージョン  
-v3系プレイヤー：v3.13.1 での動作検証をしています。  
+v3系プレイヤー：v3.15.1 での動作検証をしています。  
 v2系プレイヤー：v2.2.6 での動作検証をしています。  
 **※上記以外のバージョン、および非正式版(アルファ、ベータ、rc 等)については動作保証していません。  
 また、今後も基本的に正式版のみへの対応となりますのでご注意下さい。**  
@@ -47,6 +47,7 @@ SS5Playerの対応しているフォーマットバージョンを確認し、�
 1. プログラム側へ組み込みます。
 
   [Visual Studioの場合はこちらのFAQを参考にしてみてください。](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues/35)  
+  [Xcodeの場合はこちらのFAQを参考にしてみてください。](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues/42)  
   例として sample.sspj を変換して作られた sample.ssbp に含まれるアニメーションを再生する場合は以下の様になります。  
   [v1.1.3以前をお使いの方はこちらの記事も参照してください。](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues/32)  
   ```
