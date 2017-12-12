@@ -11,7 +11,7 @@
 OPTPiX SpriteStudio 5 で制作したアニメーションデータを Cocos2d-x 上で再生するためのプログラムです。  
 [更新内容はこちらのIssueを参照してください。](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues)  
 ### SS5Player For Cocos2d-xは開発を終了しました。  
-[現在開発中のSS6Player For Cocos2d-xはこちらです。](https://github.com/SpriteStudio/SS6PlayerForCocos2d-x)  
+[現在開発中のSS6Player For Cocos2d-xはこちらです。](https://github.com/SpriteStudio/SS6PlayerForCocos2d-x/wiki)  
   
 ## <a name="taiou">対応バージョン
 過去バージョンについては[対応バージョン一覧](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7
